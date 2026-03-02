@@ -1,0 +1,50 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+    :root {
+        --background: 247 248 250;
+        /* #F7F8FA */
+        --surface: 255 255 255;
+        /* #FFFFFF */
+        --text: 42 42 42;
+        /* #2A2A2A */
+        --muted: 161 161 161;
+        /* #A1A1A1 */
+        --border-rgb: 0, 0, 0;
+
+        --accent-start: 14 213 255;
+        /* cyan-ish */
+        --accent-mid: 53 104 255;
+        /* blue-ish */
+        --accent-end: 158 84 255;
+        /* violet-ish */
+    }
+}
+
+body {
+    background-color: rgb(var(--background));
+    color: rgb(var(--text));
+    scroll-behavior: smooth;
+    overflow-x: hidden;
+}
+
+/* Subtle typography tweaks to match Inter */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    letter-spacing: -0.02em;
+}
+
+/* Custom glow utility */
+.glow-blob {
+    position: absolute;
+    filter: blur(80px);
+    border-radius: 50%;
+    z-index: 0;
+    opacity: 0.6;
+}

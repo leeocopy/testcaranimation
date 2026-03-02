@@ -1,0 +1,8 @@
+{
+  "basePath": "/flipbook/car",
+  "pattern": "frame_%04d.webp",
+  "frameCount": 192,
+  "width": 1920,
+  "height": 1080,
+  "fps": 24
+}
